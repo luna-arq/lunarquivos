@@ -81,28 +81,12 @@ footer {
     color: #b99da7;
     font-size: 13px;
 }
-só a disposição
-Combinado! Não vou mudar uma palavra do seu texto. ♡
-
-Minha sugestão é transformar a apresentação em um cartão delicado, com:
-
-Um título centralizado.
-
-O texto em uma coluna mais estreita, para facilitar a leitura.
-
-Um coração pequeno no final.
-
-Mais respiro entre a apresentação e a seção “recentemente”.
-
-Vamos fazer isso só com CSS, sem mexer no conteúdo do seu index.html.
-
-No style.css, procure o bloco .intro e substitua por este:
 
 .intro {
     max-width: 650px;
     margin: 0 auto 90px;
-    padding: 35px 40px;
-    background: white;
+    padding: 40px;
+    background-color: #ffffff;
     border: 1px solid #eadcdf;
     border-radius: 8px;
     text-align: center;
