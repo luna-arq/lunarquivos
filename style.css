@@ -106,6 +106,15 @@ footer {
     text-align: justify;
 }
 
+.intro a {
+    color: #c98fa5;
+    text-decoration: none;
+}
+
+.intro a:hover {
+    text-decoration: underline;
+}
+
 .flower {
     color: #d7a5b6;
     font-size: 20px;
